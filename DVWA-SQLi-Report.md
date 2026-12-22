@@ -413,5 +413,3 @@ Every payload used, in order (type each into the High-level **User ID** pop-up b
 | 18 | `1' UNION SELECT user, password FROM users -- -` | **Full dump** of usernames + hashes. |
 
 ---
-
-*Prepared for the Automated Software Testing lab — DVWA SQL Injection (High). Local lab only.*
