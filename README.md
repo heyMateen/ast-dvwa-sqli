@@ -7,10 +7,6 @@ A hands-on SQL Injection exercise performed against a **local DVWA lab only**
 UNION-based and purely blind boolean-based extraction of the authentication
 database, finishing with offline hash cracking.
 
-> ⚠️ **Scope:** Everything here was done inside an isolated local DVWA instance for
-> learning. These techniques must never be used against any system you are not
-> explicitly authorised to test.
-
 ## Contents
 
 - **[`DVWA-SQLi-Report.md`](DVWA-SQLi-Report.md)** — the full write-up: method,
